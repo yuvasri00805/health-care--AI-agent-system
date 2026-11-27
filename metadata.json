@@ -1,0 +1,6 @@
+{
+  "name": "HealthCare AI",
+  "description": "Smart Patient Care & Management System using Agentic AI for elderly patients and family caregivers, featuring bilingual English & Tamil voice notifications, hospital appointment scheduling, medical report OCR explanations, and vaccination tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

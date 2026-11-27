@@ -1,0 +1,158 @@
+import type { AgentId, Language } from '../shared/types.ts';
+
+export const UI_TEXT = {
+  en: {
+    brandTitle: 'HealthCare AI',
+    nav: {
+      dashboard: 'Care Overview',
+      elderlyCare: 'Elderly Care',
+      hospital: 'Hospital Visits',
+      reports: 'Medical Reports',
+      vaccinations: 'Vaccinations',
+      agents: 'AI Agent Workflow',
+      caregiver: 'Family & Consent',
+    },
+    emergencyBtn: 'Emergency Contact',
+    voiceAssistantBtn: 'Voice Assistant',
+    notificationsBtn: 'Alerts',
+    consentTitle: 'Patient Data Privacy & AI Consent',
+    consentDesc:
+      'To protect Meenakshi Sundaram’s health records, please review and grant consent before AI agents analyze medical reports or coordinate care actions.',
+    consentGranted: 'Consent Active — AI Agents Authorized',
+    consentNotGranted: 'Consent Required Before AI Analysis',
+    grantConsentBtn: 'Grant Consent',
+    revokeConsentBtn: 'Pause AI Access',
+    dailySummaryTitle: 'Daily Healthcare Summary',
+    speakSummaryBtn: 'Read Summary Aloud',
+    stopAudioBtn: 'Stop Voice',
+    runAgentsBtn: 'Run 4-Agent Care Coordination',
+    runningAgentsBtn: 'Coordinating 4 Agents...',
+    sampleTag: 'Sample Demonstration Data',
+    liveAiTag: 'AI Analyzed',
+    stats: {
+      medsToday: "Today's Care Tasks",
+      nextVisit: 'Upcoming Hospital Visit',
+      vaccines: 'Vaccination Progress',
+      pendingApprovals: 'Pending Approvals',
+    },
+    sections: {
+      todaysReminders: "Today's Medicine & Care Reminders",
+      upcomingAppointments: 'Upcoming Hospital Appointments',
+      vaccinationStatus: 'Vaccination Status',
+      recentReports: 'Recent Medical Reports',
+      pendingNotifications: 'Smart Notification Center',
+      agentActivity: 'AI Agent Activity Status',
+    },
+    agents: {
+      elderly_care: {
+        name: 'Elderly Care Agent',
+        role: 'Medicines, meals, hydration & voice reminders',
+      },
+      hospital_mgmt: {
+        name: 'Hospital Management Agent',
+        role: 'Appointment slots, wait-time prediction & rescheduling',
+      },
+      medical_report: {
+        name: 'Medical Report Agent',
+        role: 'OCR text extraction & simple bilingual explanations',
+      },
+      vaccination: {
+        name: 'Vaccination Agent',
+        role: 'Immunization records & advance reminders',
+      },
+    } satisfies Record<AgentId, { name: string; role: string }>,
+    actions: {
+      markDone: 'Mark Done',
+      completed: 'Completed',
+      speak: 'Listen',
+      addReminder: 'Add Reminder',
+      bookSlot: 'Book Slot',
+      reschedule: 'Reschedule',
+      sendReminder: 'Send Reminder',
+      uploadReport: 'Upload & Analyze Report',
+      approve: 'Approve Action',
+      decline: 'Decline',
+      approvedLabel: 'Approved',
+      declinedLabel: 'Declined',
+    },
+  },
+  ta: {
+    brandTitle: 'HealthCare AI',
+    nav: {
+      dashboard: 'முதன்மை முகப்பு',
+      elderlyCare: 'முதியோர் பராமரிப்பு',
+      hospital: 'மருத்துவமனை சந்திப்புகள்',
+      reports: 'மருத்துவ அறிக்கைகள்',
+      vaccinations: 'தடுப்பூசி பதிவுகள்',
+      agents: 'AI முகவர் செயல்பாடு',
+      caregiver: 'குடும்பம் & அனுமதி',
+    },
+    emergencyBtn: 'அவசர உதவி',
+    voiceAssistantBtn: 'குரல் உதவியாளர்',
+    notificationsBtn: 'அறிவிப்புகள்',
+    consentTitle: 'நோயாளி தரவு பாதுகாப்பு மற்றும் அனுமதி',
+    consentDesc:
+      'மீனாட்சி சுந்தரம் அவர்களின் மருத்துவ தகவல்களை பாதுகாக்க, AI முகவர்கள் அறிக்கைகளை ஆய்வு செய்யும் முன் உங்கள் அனுமதி தேவை.',
+    consentGranted: 'அனுமதி வழங்கப்பட்டது — AI முகவர்கள் தயார்',
+    consentNotGranted: 'AI ஆய்வுக்கு முன் அனுமதி தேவை',
+    grantConsentBtn: 'அனுமதி வழங்கவும்',
+    revokeConsentBtn: 'AI அணுகலை நிறுத்தவும்',
+    dailySummaryTitle: 'இன்றைய சுகாதார சுருக்கம்',
+    speakSummaryBtn: 'சுருக்கத்தை குரலில் கேட்கவும்',
+    stopAudioBtn: 'குரலை நிறுத்து',
+    runAgentsBtn: '4-முகவர் ஒருங்கிணைப்பை இயக்கவும்',
+    runningAgentsBtn: '4 முகவர்கள் ஒருங்கிணைக்கின்றன...',
+    sampleTag: 'மாதிரி செயல்விளக்கத் தரவு',
+    liveAiTag: 'AI ஆய்வு செய்யப்பட்டது',
+    stats: {
+      medsToday: 'இன்றைய பராமரிப்பு பணிகள்',
+      nextVisit: 'அடுத்த மருத்துவமனை சந்திப்பு',
+      vaccines: 'தடுப்பூசி நிலை',
+      pendingApprovals: 'அனுமதி காத்திருப்பவை',
+    },
+    sections: {
+      todaysReminders: 'இன்றைய மருந்து மற்றும் உணவு நினைவூட்டல்கள்',
+      upcomingAppointments: 'வரவிருக்கும் மருத்துவமனை சந்திப்புகள்',
+      vaccinationStatus: 'தடுப்பூசி நிலை',
+      recentReports: 'சமீபத்திய மருத்துவ அறிக்கைகள்',
+      pendingNotifications: 'ஸ்மார்ட் அறிவிப்பு மையம்',
+      agentActivity: 'AI முகவர்களின் செயல்பாட்டு நிலை',
+    },
+    agents: {
+      elderly_care: {
+        name: 'முதியோர் பராமரிப்பு முகவர்',
+        role: 'மருந்து, உணவு, தண்ணீர் மற்றும் குரல் நினைவூட்டல்கள்',
+      },
+      hospital_mgmt: {
+        name: 'மருத்துவமனை மேலாண்மை முகவர்',
+        role: 'நேர முன்பதிவு, காத்திருப்பு கணிப்பு மற்றும் நேர மாற்றம்',
+      },
+      medical_report: {
+        name: 'மருத்துவ அறிக்கை முகவர்',
+        role: 'OCR எழுத்து பிரித்தெடுத்தல் மற்றும் எளிய தமிழ் விளக்கம்',
+      },
+      vaccination: {
+        name: 'தடுப்பூசி முகவர்',
+        role: 'தடுப்பூசி பதிவுகள் மற்றும் முன் நினைவூட்டல்கள்',
+      },
+    } satisfies Record<AgentId, { name: string; role: string }>,
+    actions: {
+      markDone: 'முடிந்தது என குறி',
+      completed: 'முடிந்தது',
+      speak: 'கேட்கவும்',
+      addReminder: 'நினைவூட்டல் சேர்',
+      bookSlot: 'நேரம் பதிவு செய்',
+      reschedule: 'நேரம் மாற்று',
+      sendReminder: 'நினைவூட்டல் அனுப்பு',
+      uploadReport: 'அறிக்கையை பதிவேற்றி ஆய்வு செய்',
+      approve: 'அனுமதி அளி',
+      decline: 'நிராகரி',
+      approvedLabel: 'அனுமதிக்கப்பட்டது',
+      declinedLabel: 'நிராகரிக்கப்பட்டது',
+    },
+  },
+} as const;
+
+export function getUiText(lang: Language) {
+  return UI_TEXT[lang];
+}
